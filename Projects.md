@@ -2,7 +2,7 @@ If you would like to learn more about our projects, please click the header of e
 
 # [Knight Air Observation Satellite (KAOS)](KAOS)
 
-# Tethered-Sat
+# [Tethered-Sat](T-Sat)
 
 # Rotating Ground Station Controller
 
