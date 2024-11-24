@@ -1,1 +1,1 @@
-Welcome to the Knights Satellie Club's wiki!
+Welcome to the Knights Satellite Club's wiki!
